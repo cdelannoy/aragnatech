@@ -1,0 +1,13 @@
+{
+  "name": "aragnatech-website",
+  "version": "1.0.0",
+  "description": "Modern website for Aragna Tech LLC - Composite Pressure Vessel Engineering",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --port=3000",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": ["aragnatech", "copv", "composite", "pressure-vessels"],
+  "author": "Aragna Tech LLC",
+  "license": "ISC"
+}
